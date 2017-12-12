@@ -20,3 +20,5 @@
 1. Lukáš Nekola
 1. Jekaterina Krivenchuk
 1. David Zamrazil
+
+Prezentace z poslední cvičení: [prezentace](https://docs.google.com/presentation/d/1mN8X0zabQgVexqIFD2z4atyxGTn3jtwXCPBFsstDPEU/edit)
