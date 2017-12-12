@@ -1,6 +1,6 @@
 # Class diagram
 
-![Class diagram](https://drive.google.com/open?id=1rzVe5FlRlYNvhEB5HyJnilQY-jFw_IYh)
+![Class diagram](https://lh4.googleusercontent.com/jbsHmYPVXcrvad0QMLftCobeQ1ERMkk9csOBUyb3Q8zBjqlIaTtJizrl-swqKsHVAIaNHnH4fCTDorr80IGf=w1920-h1012-rw)
 
 
 
