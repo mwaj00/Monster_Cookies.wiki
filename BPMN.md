@@ -1,3 +1,1 @@
-[BPMN](https://drive.google.com/drive/folders/1aso1csetwbuy9ZFbwsNN4316Cgi7n8f4)
-
-![BPMN](https://drive.google.com/drive/folders/1aso1csetwbuy9ZFbwsNN4316Cgi7n8f4)
+![BPMN](https://lh6.googleusercontent.com/7yDpmpiGEcNfBLBBVWXsxvKXnnDq5gxmhTzn61OXgwXQ0beZxpllRngfqk-25PlvEG2pou7BKeG6KY2Pz9om=w1920-h950-rw)
