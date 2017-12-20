@@ -1,1 +1,1 @@
-![BPMN](https://lh6.googleusercontent.com/7yDpmpiGEcNfBLBBVWXsxvKXnnDq5gxmhTzn61OXgwXQ0beZxpllRngfqk-25PlvEG2pou7BKeG6KY2Pz9om=w1920-h950-rw)
+![BPMN](https://lh6.googleusercontent.com/1QkBceLgIqV8IN0eY3J1ufBf2hZAMDF2i2zsQazdzrxhlBkD3onvetWmc2IIj85POSUvxIvTrx1XqTxNCkzf=w1920-h950-rw)
